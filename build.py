@@ -255,7 +255,7 @@ ALSO = [
     (17, "Coalition strikes hit Sanaa, wounding about 15",
      "AP \u00b7 Insight Intl \u2014 Houthi-reported"),
     (18, "Honduras bus crash kills at least 9, injures 28",
-     "Reuters \u00b7 Reuters"),
+     "Reuters \u00b7 QNA"),
     (19, "Palmeiras win fourth Copa Libertadores, 1\u20130",
      "Reuters \u00b7 FIFA"),
     (20, "Real Madrid stunned 2\u20131 by Alav\u00e9s at the Bernab\u00e9u",
